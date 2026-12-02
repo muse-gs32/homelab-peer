@@ -1,0 +1,17 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "backup_advisor"
+      ],
+      "front_man": "backup_advisor",
+      "network": "backup_advisor",
+      "url": "backup_advisor"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}
